@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">宿舍电量</string>
+    <string name="widget_name">宿舍电量</string>
+    <string name="widget_desc">照明与空调双表余量</string>
+</resources>
